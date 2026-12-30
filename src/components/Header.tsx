@@ -8,9 +8,6 @@ export function Header() {
           RADSHRIMP
         </Link>
         <nav className="flex items-center gap-6 text-sm">
-          <Link href="/leaderboard" className="text-rad-text hover:text-rad-accent no-underline">
-            Leaderboard
-          </Link>
           <Link href="/privacy" className="text-rad-text hover:text-rad-accent no-underline">
             Privacy
           </Link>

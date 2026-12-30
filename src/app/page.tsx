@@ -1,5 +1,3 @@
-import Link from 'next/link';
-
 export default function Landing() {
   return (
     <div className="space-y-16">
@@ -17,6 +15,14 @@ export default function Landing() {
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <a
+            href="https://apps.apple.com/app/radshrimp/id6771932649"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Download on the App Store"
+          >
+            <img src="/app-store-badge.svg" alt="Download on the App Store" className="h-[40px] w-auto" />
+          </a>
+          <a
             href="https://play.google.com/store/apps/details?id=com.wardrakes.radshrimp"
             target="_blank"
             rel="noopener noreferrer"
@@ -28,12 +34,6 @@ export default function Landing() {
               className="h-[60px] w-auto"
             />
           </a>
-          <Link
-            href="/leaderboard"
-            className="px-6 py-3 border border-rad-accent text-rad-accent rounded-md font-medium hover:bg-rad-accent hover:text-black transition no-underline"
-          >
-            Live Leaderboard
-          </Link>
         </div>
       </section>
 
