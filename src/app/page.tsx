@@ -35,6 +35,20 @@ export default function Landing() {
             />
           </a>
         </div>
+
+        <video
+          src="/gameplay.mp4"
+          poster="/gameplay.jpg"
+          width={960}
+          height={540}
+          autoPlay
+          muted
+          loop
+          playsInline
+          controls
+          aria-label="RADSHRIMP gameplay"
+          className="mt-12 w-full max-w-3xl h-auto mx-auto rounded-lg border border-rad-border"
+        />
       </section>
 
       <section className="grid md:grid-cols-3 gap-6 pt-12 border-t border-rad-border">
